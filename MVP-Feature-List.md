@@ -13,6 +13,6 @@ ________, inspired by Valorant, is ______________.
 * Users may only delete the tickets that they have created.
 
 ## 3. Media
-* Logged-in users may create or update a media (image)
+* Logged-in users may create a media (image)
 * Any user will be able to view media on the media page.
 * Logged-in users may only delete the media that they have uploaded.
